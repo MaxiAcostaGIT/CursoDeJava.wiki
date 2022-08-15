@@ -4,10 +4,14 @@
 
 - Paso 2: Hacer GitBash en la carpeta.
 
-![image](https://user-images.githubusercontent.com/111078580/184660441-83082c01-1992-413b-863e-bf1ef1a2b983.png)
+![image](https://user-images.githubusercontent.com/111078580/184661271-8e979c59-5580-4d72-ae44-c9167e0edf5d.png)
 
 - Paso 3: En la consola ejecutar el comando "git clone (URL del repositorio remoto)".
 
-![image](https://user-images.githubusercontent.com/111078580/184660342-34fb0bc9-8b9c-4659-a37e-cc6c53080fb0.png)
+![image](https://user-images.githubusercontent.com/111078580/184661265-1f128cde-d072-48a0-8273-f5b059cd0f67.png)
+
+- Paso 4: Los archivos sera clonados en la carpeta local.
+
+![image](https://user-images.githubusercontent.com/111078580/184661426-edc428cb-6e60-42f8-b25c-63f665000042.png)
 
 
